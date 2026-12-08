@@ -46,7 +46,8 @@ margin recovery plan for the coming fiscal year.
 **Training and Credentials**
 
 [Adobe Trainings](adobe/)
-[Power BI Trainings](Power-BI/)
+
+[Power BI Trainings](power-bi/)
 
 
 
