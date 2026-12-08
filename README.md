@@ -17,29 +17,29 @@ Ryan Kuscsik, Master of Accounting student at the University of Arizona with an 
 they expire.
 **Recommendation:** Replace non-contactless Debit cards expiring in 7-12 months: 176 cards for $1,408 (176 × $8).
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/CardPortfolioReviewContactlessReadiness_17921027157500/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/ryankuscsik/viz/InitialE-CommerceProfitabilityAnalysis_17890105778200/ExploratoryDash)
 
 ### Cut Inside Sales Discounts: They Turn $85K of Contribution Into a $17K Loss
 **Client:** Southwest Office Solutions · **For:**  VP of Sales · **Decision:**  One chnage to the account service policy for FY2026
 **Recommendation:**  Reduce discounting on Inside Sales accounts. Net contribution for this tier is positive $85,278 before discounting and negative after ($16,822). Other channels remain profitable through the same discount practice.  
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/AdvancinginTableau-Part2/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/ryankuscsik/viz/AdvancinginTableau-Part2/AccountPortfolioDashboard)
 
 ### Tables Have the Lowest Profit Margin Among 2025 Unprofitable Subcategories, With Continued Decline Over the Past Year
 **Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:**put exactly one product subcategory on a
 margin recovery plan for the coming fiscal year. 
 **Recommendation:**  I recommend Tables because it has the lowest profit margin among the subcategories with negative profitability, and its margin has continued to decline over the past year. 
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/InitialE-CommerceProfitabilityAnalysis_17890105778200/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
+[[View the interactive dashboard on Tableau Public]
+](https://public.tableau.com/app/profile/ryankuscsik/viz/CardPortfolioReviewContactlessReadiness_17921027157500/ExploratoryDash)
 <br>
 <br>
 
 **More Work**.
 
-[IMDb Movie Data Analysis](https://public.tableau.com:9443/views/IMDbMovieDataAnalysis_17949856550360/DataMoviesIMDBDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[IMDb Movie Data Analysis](https://public.tableau.com/app/profile/ryankuscsik/viz/IMDbMovieDataAnalysis_17949856550360/DataMoviesIMDBDashboard)
 
-[Card Growth Analysis – Wildcat Rewards Offer](https://public.tableau.com:9443/views/CardGrowthAnalysisWildcatRewardsOffer_17930397707030/ExploratoryDashbaord?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[Card Growth Analysis – Wildcat Rewards Offer](https://public.tableau.com/app/profile/ryankuscsik/viz/CardGrowthAnalysisWildcatRewardsOffer_17930397707030/ExploratoryDashbaord)
 
 [Adobe Express Infographic](https://github.com/RyanKuscsik/mis561-portfolio/blob/main/adobe/kuscsik-Data-Storytelling.pdf)
 
