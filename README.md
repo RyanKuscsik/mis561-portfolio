@@ -51,9 +51,10 @@ margin recovery plan for the coming fiscal year.
 
 
 **How I Use AI**
+
 I use AI as a design reviewer: I give it screenshots of my dashboards along with the assignment guidelines, and it critiques my choices and suggests title wording and Tableau steps. I don't rely on it for the data, the numbers, or the final recommendation, since I check every figure against my own data and decide myself which suggestions to adopt or reject. [ai fluency](AI)
 
-
+    
 
 **Course Log**
 
