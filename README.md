@@ -1,6 +1,47 @@
 # mis561-portfolio
 Portfolio of Projects from my Data Visualization Course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools.
 
+About Me. Ryan Kuscsik, Master of Accounting student at the University of Arizona with an interest in accounting, data analytics, and data visualization; [Tableau Public](https://public.tableau.com/app/profile/ryankuscsik/vizzes), [LinkedIn](https://www.linkedin.com/in/ryan-kuscsik/).
+
+Featured Work. Your three revised pieces, each written as a short case study (example below).
+### Replace 176 Non-Contactless Debit Cards Expiring in 7 to 12 Months for $1,408
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** Which non-contactless cards to replace early, before
+they expire.
+**Recommendation:** Replace non-contactless Debit cards expiring in 7-12 months: 176 cards for $1,408 (176 × $8).
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/CardPortfolioReviewContactlessReadiness_17921027157500/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+### Cut Inside Sales Discounts: They Turn $85K of Contribution Into a $17K Loss
+**Client:** Southwest Office Solutions · **For:**  VP of Sales · **Decision:**  One chnage to the account service policy for FY2026
+**Recommendation:**  Reduce discounting on Inside Sales accounts. Net contribution for this tier is positive $85,278 before discounting and negative after ($16,822). Other channels remain profitable through the same discount practice.  
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/AdvancinginTableau-Part2/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+### Tables Have the Lowest Profit Margin Among 2025 Unprofitable Subcategories, With Continued Decline Over the Past Year
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:**put exactly one product subcategory on a
+margin recovery plan for the coming fiscal year. 
+**Recommendation:**  I recommend Tables because it has the lowest profit margin among the subcategories with negative profitability, and its margin has continued to decline over the past year. 
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/InitialE-CommerceProfitabilityAnalysis_17890105778200/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+
+
+3. More Work. One line each for your other Tableau pieces, plus your Adobe Express work sample and pitch.
+4. Training and Credentials. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
+their folders.
+5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
+linked to your ai folder.
+6. Course Log (optional). Move your dated flex entries here, to the bottom, so the top of the page reads as a
+portfolio.
+
+
+
+
+
+
+
+
+
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain your design, https://public.tableau.com/views/InitialE-CommerceProfitabilityAnalysis_17890105778200/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link, If I were doing this again I would have spent more time analyzing the data in excel.
 
 Account Profitability and Service Tiers, Develop a basic profitability set of dashboards and explain your design, https://public.tableau.com/views/AdvancinginTableau-Part2/DesignJustification?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link, If I were doing this again, I would spend more time exploring the data.
