@@ -8,7 +8,8 @@ Ryan Kuscsik, Master of Accounting student at the University of Arizona with an 
 
 [LinkedIn](https://www.linkedin.com/in/ryan-kuscsik/).
 
-
+<br>
+<br>
 
 **Featured Work**
 ### Replace 176 Non-Contactless Debit Cards Expiring in 7 to 12 Months for $1,408
@@ -31,7 +32,8 @@ margin recovery plan for the coming fiscal year.
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
 [[View the interactive dashboard on Tableau Public]](https://public.tableau.com:9443/views/InitialE-CommerceProfitabilityAnalysis_17890105778200/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-
+<br>
+<br>
 
 **More Work**.
 
@@ -41,7 +43,8 @@ margin recovery plan for the coming fiscal year.
 
 [Adobe Express Infographic](https://github.com/RyanKuscsik/mis561-portfolio/blob/main/adobe/kuscsik-Data-Storytelling.pdf)
 
-
+<br>
+<br>
 
 **Training and Credentials**
 
@@ -49,13 +52,15 @@ margin recovery plan for the coming fiscal year.
 
 [Power BI Trainings](power-bi/)
 
-
+<br>
+<br>
 
 **How I Use AI**
 
 I use AI as a design reviewer: I give it screenshots of my dashboards along with the assignment guidelines, and it critiques my choices and suggests title wording and Tableau steps. I don't rely on it for the data, the numbers, or the final recommendation, since I check every figure against my own data and decide myself which suggestions to adopt or reject. [ai fluency](ai)
 
-    
+  <br>
+<br>  
 
 **Course Log**
 
