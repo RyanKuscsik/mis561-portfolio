@@ -2,7 +2,9 @@
 Portfolio of Projects from my Data Visualization Course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools.
 
 **About Me**
-Ryan Kuscsik, Master of Accounting student at the University of Arizona with an interest in accounting, data analytics, and data visualization; [Tableau Public](https://public.tableau.com/app/profile/ryankuscsik/vizzes), [LinkedIn](https://www.linkedin.com/in/ryan-kuscsik/).
+Ryan Kuscsik, Master of Accounting student at the University of Arizona with an interest in accounting, data analytics, and data visualization; 
+[Tableau Public](https://public.tableau.com/app/profile/ryankuscsik/vizzes)
+[LinkedIn](https://www.linkedin.com/in/ryan-kuscsik/).
 
 **Featured Work**
 ### Replace 176 Non-Contactless Debit Cards Expiring in 7 to 12 Months for $1,408
@@ -31,11 +33,11 @@ margin recovery plan for the coming fiscal year.
 
 [Card Growth Analysis – Wildcat Rewards Offer](https://public.tableau.com:9443/views/CardGrowthAnalysisWildcatRewardsOffer_17930397707030/ExploratoryDashbaord?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-[Adobe Express Infographic](adobe
-/kuscsik-Data-Storytelling.pdf)
+[Adobe Express Infographic]
 
 **Training and Credentials**. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
 their folders.
+
 [Adobe Trainings](adobe/)
 [Power BI Trainings](Power-BI/)
 
@@ -43,15 +45,6 @@ their folders.
 I use AI as a design reviewer: I give it screenshots of my dashboards along with the assignment guidelines, and it critiques my choices and suggests title wording and Tableau steps. I don't rely on it for the data, the numbers, or the final recommendation, since I check every figure against my own data and decide myself which suggestions to adopt or reject. [ai fluency](AI)
 
 **Course Log**
-
-
-
-
-
-
-
-
-
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain your design, https://public.tableau.com/views/InitialE-CommerceProfitabilityAnalysis_17890105778200/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link, If I were doing this again I would have spent more time analyzing the data in excel.
 
 Account Profitability and Service Tiers, Develop a basic profitability set of dashboards and explain your design, https://public.tableau.com/views/AdvancinginTableau-Part2/DesignJustification?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link, If I were doing this again, I would spend more time exploring the data.
