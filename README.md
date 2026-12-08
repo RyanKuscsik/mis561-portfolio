@@ -35,12 +35,13 @@ Adobe Express Infographic
 
 **Training and Credentials**. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
 their folders.
-Adobe Trainings
+[Adobe Trainings](adobe/)
+[Power BI Trainings](Power-BI/)
 
-5. How I Use AI. Two or three sentences on how you use AI in your analysis and where you don’t rely on it,
-linked to your ai folder.
-6. Course Log (optional). Move your dated flex entries here, to the bottom, so the top of the page reads as a
-portfolio.
+**** How I Use AI****
+I use AI as a design reviewer: I give it screenshots of my dashboards along with the assignment guidelines, and it critiques my choices and suggests title wording and Tableau steps. I don't rely on it for the data, the numbers, or the final recommendation, since I check every figure against my own data and decide myself which suggestions to adopt or reject. [ai fluency](AI)
+
+**Course Log**
 
 
 
