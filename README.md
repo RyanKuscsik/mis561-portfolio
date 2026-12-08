@@ -31,7 +31,8 @@ margin recovery plan for the coming fiscal year.
 
 [Card Growth Analysis – Wildcat Rewards Offer](https://public.tableau.com:9443/views/CardGrowthAnalysisWildcatRewardsOffer_17930397707030/ExploratoryDashbaord?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-Adobe Express Infographic 
+[Adobe Express Infographic](adobe
+/kuscsik-Data-Storytelling.pdf)
 
 **Training and Credentials**. Your DataCamp Power BI courses and your Adobe trainings and badges, linked to
 their folders.
