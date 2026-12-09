@@ -26,7 +26,7 @@ they expire.
 [[View the interactive dashboard on Tableau Public]](https://public.tableau.com/app/profile/ryankuscsik/viz/AdvancinginTableau-Part2/AccountPortfolioDashboard)
 
 ### Tables Have the Lowest Profit Margin Among 2025 Unprofitable Subcategories, With Continued Decline Over the Past Year
-**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:**put exactly one product subcategory on a
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** put exactly one product subcategory on a
 margin recovery plan for the coming fiscal year. 
 **Recommendation:**  I recommend Tables because it has the lowest profit margin among the subcategories with negative profitability, and its margin has continued to decline over the past year. 
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
